@@ -48,6 +48,17 @@ npm start
 
 개발 서버 실행 후 [http://localhost:3000](http://localhost:3000)에서 확인할 수 있습니다.
 
+## 🚀 Railway 배포
+
+이 프로젝트는 Railway에 쉽게 배포할 수 있습니다:
+
+1. [Railway](https://railway.app)에 로그인
+2. "New Project" 클릭
+3. GitHub 저장소 연결
+4. 자동으로 감지된 설정 확인 및 배포
+
+Railway는 `railway.json` 설정을 자동으로 인식하여 Next.js 앱을 배포합니다.
+
 ## 📁 프로젝트 구조
 
 ```
